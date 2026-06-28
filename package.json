@@ -1,0 +1,15 @@
+{
+  "name": "athena-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Athena Concierge — a conversational booking assistant that plugs into Altegio.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

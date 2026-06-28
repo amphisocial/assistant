@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Athena Concierge — booking assistant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <div class="brand"><span class="mark">◆</span> Athena <b>Concierge</b></div>
+      <div class="sub" id="sub">Conversational booking assistant</div>
+    </header>
+
+    <section class="hero">
+      <h1>Let customers book by just <em>chatting</em>.</h1>
+      <p>The assistant answers like your front desk — finds services, checks open times, and writes the appointment straight into Altegio. Drop it into Instagram, WhatsApp, or your site.</p>
+      <div class="pills">
+        <span class="pill" data-q="What services do you offer?">What services do you offer?</span>
+        <span class="pill" data-q="I'd like a haircut tomorrow afternoon">Haircut tomorrow afternoon</span>
+        <span class="pill" data-q="Do you have anything with Marcus on Saturday morning?">Saturday with Marcus</span>
+      </div>
+    </section>
+
+    <section class="chat-card">
+      <div class="chat-head">
+        <div><span class="dot"></span> <b id="bizname">Booking assistant</b> <span class="mode" id="mode"></span></div>
+        <button class="voicebtn" id="voice" title="Toggle voice">🔊 Voice off</button>
+      </div>
+      <div class="messages" id="messages"></div>
+      <div class="composer">
+        <button class="mic" id="mic" title="Speak">🎙️</button>
+        <input id="input" placeholder="Type a message…" autocomplete="off" />
+        <button class="send" id="send">Send</button>
+      </div>
+      <div class="hint" id="hint"></div>
+    </section>
+
+    <footer class="foot">
+      <span>Part of the Athena AI suite</span>
+      <span id="metaline"></span>
+    </footer>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
